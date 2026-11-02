@@ -4,9 +4,9 @@ This repository is intended to hold the config files for the Unix utilities used
 
 I'm using [chezmoi](https://chezmoi.io), the dotfile management tool that allows for declaratively defining your configurations across many diverse machines from a single source of truth.
 
-At present, I use two primary x86_64 desktops: One running Fedora 44; the other running Windows with Ubuntu 26.04 on WSL. My chezmoi configuration will largely be designed around these machines but should be generally applicable to other Ubuntu- or Fedora-flavors of Linux, particularly those running GNOME.
+I use two primary x86_64 desktops: One running Fedora 44; the other running Windows with Ubuntu 26.04 on WSL. My chezmoi configuration will largely be designed around these machines but should be generally applicable to other Ubuntu- or Fedora-flavors of Linux, particularly those running GNOME.
 
-Note that I intend for these configs to be limited in scope to a single user's home directory. Besides the system-wide packages that get installed, chezmoi shouldn't touch anything outside of `/home/$USER`. As such, provisioning a fresh machine requires some manual steps in addition to running `chezmoi apply`.
+Note that I intend for these configs to be limited in scope to a single user's home directory. Besides the system-wide packages that get installed, chezmoi shouldn't touch anything outside of `$HOME`. As such, provisioning a fresh machine requires some manual steps in addition to running `chezmoi apply`.
 
 # Setup Instructions (aka: Notes to Future Self)
 
@@ -89,7 +89,7 @@ newgrp dialout
 
 ### Windows
 
-At present, I'm using the default Windows Terminal. To match my Linux terminal (Alacritty, Ptyxis, etc) config, manually install the appropriate nerd font and theme.
+Presently, I'm using the default Windows Terminal. To match my Linux terminal (Alacritty, Ptyxis, etc) config, manually install the appropriate nerd font and theme.
 
 Nerd font:
 1) Download an unzip `https://github.com/ryanoasis/nerd-fonts/releases/latest/download/JetBrainsMono.zip`.
