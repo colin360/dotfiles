@@ -1,7 +1,7 @@
 systemPackages:
   dnf:
     - curl
-    - pipx
+    - uv
     - fzf
     - zoxide
     - fastfetch
@@ -25,7 +25,7 @@ systemPackages:
     - tio
   apt:
     - curl
-    - pipx
+    - uv
     - fzf
     - zoxide
     - fastfetch
